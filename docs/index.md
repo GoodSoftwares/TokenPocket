@@ -2,13 +2,13 @@
 
 ## Latest
 
-- **Version**: 2.32.0
-- **Date**: 2026-11-20 19:41:37 UTC
-- **SHA256**: `806adafaec4c2db49b43de48c514e7e4bec71d1aa6342e530eb561066635e75b`
+- **Version**: 2.33.0
+- **Date**: 2026-12-03 14:39:22 UTC
+- **SHA256**: `9bfddaca539908f4c7a0ec1465ff959d39b0c387886ff936f6b2352375b5bead`
 - **Download**:
-  - Github: [https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.32.0/app.apk](https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.32.0/app.apk)
-  - Mirror 1 (gh-proxy): [https://gh-proxy.org/https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.32.0/app.apk](https://gh-proxy.org/https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.32.0/app.apk)
-  - Mirror 2 (axisnow): [https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.32.0/app.apk](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.32.0/app.apk)
+  - Github: [https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.33.0/app.apk](https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.33.0/app.apk)
+  - Mirror 1 (gh-proxy): [https://gh-proxy.org/https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.33.0/app.apk](https://gh-proxy.org/https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.33.0/app.apk)
+  - Mirror 2 (axisnow): [https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.33.0/app.apk](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.33.0/app.apk)
 
 > [!WARNING]
 > **Always check the SHA256 before installing.**
@@ -19,6 +19,7 @@
 
 | Version | SHA256 | Update Time | Download |
 |---------|--------|-------------|----------|
+| 2.33.0 | `9bfddaca539908f4c7a0ec1465ff959d39b0c387886ff936f6b2352375b5bead` | 2026-12-03 14:39:22 UTC | [Github](https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.33.0/app.apk) <br> [Mirror 1 (gh-proxy)](https://gh-proxy.org/https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.33.0/app.apk) <br> [Mirror 2 (axisnow)](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.33.0/app.apk) |
 | 2.32.0 | `806adafaec4c2db49b43de48c514e7e4bec71d1aa6342e530eb561066635e75b` | 2026-11-20 19:41:37 UTC | [Github](https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.32.0/app.apk) <br> [Mirror 1 (gh-proxy)](https://gh-proxy.org/https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.32.0/app.apk) <br> [Mirror 2 (axisnow)](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.32.0/app.apk) |
 | 2.31.0 | `1f4470b837f90c4336fdf75b487de6a330f2d827577360abf686e68510ca4fdd` | 2026-11-05 19:37:44 UTC | [Github](https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.31.0/app.apk) <br> [Mirror 1 (gh-proxy)](https://gh-proxy.org/https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.31.0/app.apk) <br> [Mirror 2 (axisnow)](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.31.0/app.apk) |
 | 2.30.1 | `297312d03a1971bc1350e1e440ae1124f2de9783492d38a6b693b40234d0b94e` | 2026-10-25 15:41:53 UTC | [Github](https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.30.1/app.apk) <br> [Mirror 1 (gh-proxy)](https://gh-proxy.org/https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.30.1/app.apk) <br> [Mirror 2 (axisnow)](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/TokenPocket/releases/download/v2.30.1/app.apk) |
